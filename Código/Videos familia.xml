@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Privado > Videos familia.  Vídeos de la familia organizados por años, alojados en Google Drive o Mega.
+
+     Cada <folder> es una carpeta (aquí, un año). Cada vídeo es un <item ...> y admite estos enlaces:
+        drive="ENLACE o ID de Google Drive"   (compartido como "Cualquier persona con el enlace")
+                                              ej.: https://drive.google.com/file/d/XXXXXXXXXXXXXXXXXXXXXXXXX/view
+        mega="ENLACE de Mega"                 ej.: https://mega.nz/file/XXXXXXXX#YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+     Rellena UNO de los dos (o los dos: entonces Kodi pregunta qué servidor usar). Los enlaces vacíos se ignoran.
+     Opcional: thumb="..." (miniatura), plot="..." (descripción), year="...".
+     Escribe & como &amp; dentro de las URL.
+
+     TAMBIÉN PUEDES poner la carpeta entera de un año y que el addon muestre todo lo que haya dentro:
+       <folder name="Año 2013" drive_folder="https://drive.google.com/drive/folders/XXXXXXXXXXXXXXXX"/>
+       <folder name="Año 2013" mega_folder="https://mega.nz/folder/XXXXXXXX#YYYYYYYYYYYYYYYYYYYYYY"/> -->
+<tree name="Videos familia">
+    <folder name="Año 2013" year="2013" plot="Vídeos de la familia del año 2013.">
+        <item title="Vídeo de prueba 1 (2013)" plot="Primer vídeo de prueba de 2013. Pega tu enlace de Drive o Mega." year="2013"
+              drive="" mega="" thumb=""/>
+        <item title="Vídeo de prueba 2 (2013)" plot="Segundo vídeo de prueba de 2013. Pega tu enlace de Drive o Mega." year="2013"
+              drive="" mega="" thumb=""/>
+    </folder>
+    <folder name="Año 2014" year="2014" plot="Vídeos de la familia del año 2014.">
+        <item title="Vídeo de prueba 1 (2014)" plot="Primer vídeo de prueba de 2014. Pega tu enlace de Drive o Mega." year="2014"
+              drive="" mega="" thumb=""/>
+        <item title="Vídeo de prueba 2 (2014)" plot="Segundo vídeo de prueba de 2014. Pega tu enlace de Drive o Mega." year="2014"
+              drive="" mega="" thumb=""/>
+    </folder>
+	<folder name="Años" year="" plot="Vídeos de la familia del año .">
+        <item title="* Toledo 1999" drive="https://drive.google.com/file/d/1wwwS49t__5vA0oQizrTxZdJdTwt-CEIb/view?usp=sharing"/>
+		<item title="* Villasequilla y madrid 2000" drive="https://drive.google.com/file/d/1HQGtXwbneJsPZG8KziO37p1g4VhRvjJS/view?usp=sharing"/>
+		<item title="* Boda loli martin 2001" drive="https://drive.google.com/file/d/1FeFN8cmQ3u8lRA-GdELJVkEcyVr6BwPg/view?usp=sharing"/>
+		<item title="* Calçotada 2001" drive="https://drive.google.com/file/d/1qYfT89wqwoRMcwduIqQ7KeecZ42THxoF/view?usp=sharing"/>
+		<item title="* Arbucias 2001" drive="https://drive.google.com/file/d/1jSIsiDOVhj2AoTsnL-sZlLoVdeFHGmXP/view?usp=sharing"/>
+		<item title="* Navidad  reyes 2005" drive="https://drive.google.com/file/d/1-xc8nq6BD0UtIopuu-RtfQZiWvgysGDa/view?usp=sharing"/>
+		<item title="* Vídeo del piso" drive="https://drive.google.com/file/d/1h8n128eJuICE1rD5kK7kOZAnAVNfYf3S/view?usp=sharing"/>
+		<item title="* Noruega 2005" drive="https://drive.google.com/file/d/1IO_cWyZtmfTKKSesHBjskOw4jlpk6-aY/view?usp=sharing"/>
+		<item title="* Escocia2006" drive="https://drive.google.com/file/d/1HO2FK4B-ZlZgfwHYIhXWidBicWTXSN11/view?usp=sharing"/>
+		<item title="* Nacimiento Ainhoa 2007" drive="https://drive.google.com/file/d/1dVnFSDq4vdCtB9qP5_Bw05PtpsNy_xeZ/view?usp=sharing"/>
+		<item title="* Verano Cunit 2007" drive="https://drive.google.com/file/d/1U2ON3aiuIIMoNAxlc-SAWoweGx6CeG55/view?usp=sharing"/>
+		<item title="* Navidad 2007" drive="https://drive.google.com/file/d/1PeZdEst5TQDtlrj-M5xfN7e94hFHL0v5/view?usp=sharing"/>
+		<item title="* Cumpleaños de Ainhoa y Pesca 2008" drive="https://drive.google.com/file/d/1sHg1_3Cm8bf041WNlSPOJWq_QfPAH4bV/view?usp=sharing"/>
+		<item title="* Portaventura 2008" drive="https://drive.google.com/file/d/1OasEs8P52KxOU-t63BqJve-foieVvmQw/view?usp=sharing"/>
+		<item title="* Zoo 2009" drive="https://drive.google.com/file/d/1g47v_mpGqmDGYn9uRiGxvxgw9ZYdC1nk/view?usp=sharing"/>
+		<item title="* cantajuegos carnaval nieve 2009" drive="https://drive.google.com/file/d/17_UwPPxdoh4D9QjSk0ybK4S9G9VlgTF-/view?usp=sharing"/>
+		<item title="* Carnaval mona 2009" drive="https://drive.google.com/file/d/1mkbYEWeyVyvvbgaPyQtJA3uE8hmcBk1h/view?usp=sharing"/>
+		<item title="* Chikipark y mona 2009" drive="https://drive.google.com/file/d/1y1YKuXuDRjG9EVXHU2WemHRUZFc8q8id/view?usp=sharing"/>
+		<item title="* San juan 2009" drive="https://drive.google.com/file/d/1iZOhJXlCAJ1nUdWYmHuHejSAp3YNjwGm/view?usp=sharing"/>
+		<item title="* Boda javi-rosa 2009" drive="https://drive.google.com/file/d/18Uf1TRMjoyUzvAkPK25Hg5u5E8sPLtJR/view?usp=sharing"/>
+		<item title="* Pedraforca 2009" drive="https://drive.google.com/file/d/1aUUwrvZUQ4xGyZFfsVqRIhu8ToBlXEId/view?usp=sharing"/>
+		<item title="* Carnaval cunit 2009" drive="https://drive.google.com/file/d/1Nud-xBojRYtp3by8aRFRr5v19Og2OQBE/view?usp=sharing"/>
+		<item title="* Navidad y Reyes 2009" drive="https://drive.google.com/file/d/1IjYdqHyVD4ghv24V88m6kTmJ65u1uDTB/view?usp=sharing"/>
+		<item title="* Cumpleaños ainhoa 2009" drive="https://drive.google.com/file/d/1F0RxI0ML3qs2A5JhHzthnBTzxSngpML8/view?usp=sharing"/>
+		<item title="* fira 09 sanjuan nieve 2010" drive="https://drive.google.com/file/d/1Q7PIkZsy280mQ_td1D1khR1OLMiovLqq/view?usp=sharing"/>
+		<item title="* Cumpleaños de Ainhoa 2010" drive="https://drive.google.com/file/d/11NpdkW-bQSCOQ81u2BrBl40k-SrL9Zwk/view?usp=sharing"/>
+		<item title="* Verano Asturias 2010" drive="https://drive.google.com/file/d/1yw3t9dmCm4JO0JGTDsysuXImt0yqzkXL/view?usp=sharing"/>
+		<item title="* Navidad y Reyes 2009/10" drive="https://drive.google.com/file/d/1-MlOZ96InkDmJzUCEt5O87tOIkBqUcJe/view?usp=sharing"/>
+		<item title="* Navidad  reyes 2010/11" drive="https://drive.google.com/file/d/1UN63otyw4eVna6l2GLVP3lgJWVGcEo6o/view?usp=sharing"/>
+		<item title="* Año 2011" terabox="https://1024terabox.com/s/1ikpqZkS7751qEl1vmkiOhA" drive="https://drive.google.com/file/d/1nmFGNfgcGGdX4vJcryYU5FBnhu-vntbX/view?usp=sharing" mega="https://mega.nz/file/9BNmWLBK#mvG_Yuz_MGmCj0bQ746nHyohT5vmvNOvJiCCSSxq4ZM"/>
+		<item title="* Verano Portaventura salou 2011" drive="https://drive.google.com/file/d/1Y4nneEd6WfMqUGLtvVt5tUyHh9jrmL35/view?usp=sharing" mega="https://mega.nz/file/lNUSFCLQ#axVwVasPu5lYdU_ILQiidmDd3hO1vvccZryF8O2hDq4"/>
+		<item title="* Verano salou 2011" drive="https://drive.google.com/file/d/1f91darWYVPW3rYP8X9lm6exEXqT3zpvj/view?usp=sharing" mega="https://mega.nz/file/lNUSFCLQ#axVwVasPu5lYdU_ILQiidmDd3hO1vvccZryF8O2hDq4"/>
+		<item title="* Cumpleaños ainhoa 2011" drive="https://drive.google.com/file/d/1ZhmJdFmst5LXxNBqHOmihR6c2KCh_Xol/view?usp=sharing"/>
+		<item title="* Navidad  Reyes 2011-12" drive="" mega="https://mega.nz/file/HgoiQJha#1PwapLBhTKFrjGn1a4iEvegvglsT6KpBviihKvvGo7c"/>
+		<item title="* Cumple de Ainhoa 2012" drive="https://drive.google.com/file/d/1A4S0yqL2tY2d2iwAsxrceYrksu7ZlPdE/view?usp=sharing" mega="https://mega.nz/file/ZEExULhR#uayxW3O9v3WE4Y_VwuZ47Vy3_k3AnkI8ugQivArTj6U"/>
+		<item title="* Verano marinador 2012" drive="https://drive.google.com/file/d/1w2g05bpY6w9C5rvCr3X5PsTYqt5D_SEX/view?usp=sharing" mega="https://mega.nz/file/nSgS0YxT#1s-E3-wnTDGFVsk9q1phK1FGzPenSH-RbXUktXzbv_w"/>
+		<item title="* Port aventura navidad y reyes 2012-13" drive="https://drive.google.com/file/d/1hXeFG6hGg3SvJh0-rdJfN9YvO5kNWYn7/view?usp=sharing" mega="https://mega.nz/file/3sAwFABQ#IL93mFr8ylB2-k9yGR9-YLiBaQDCR7UY0plBJkGpZ84"/>
+		<item title="* Pesca Cumple Xavi pantano Santa Fe 2012" drive="https://drive.google.com/file/d/1scV1OWtPBLdRJL83JHiL9hSqlYKSKETC/view?usp=sharing" mega="https://mega.nz/file/5dUwlKJA#qxHYlrxRMdWIdoC0lNXW7BwOO8SZop1sWSzQzeYCfSk"/>
+		<item title="* Nieve carnaval malgrat 2013" drive="" mega="https://mega.nz/file/j9IQXRhS#vWHnTPtK8unPp99D5rN_EFTfk2isLiFGN73J5XsGOFc"/>
+		<item title="* Verano 2013 Albarracin Dinopolis " drive="" mega=""/>
+		<item title="* Verano 2013 Toledo parque warner Bernabeu monasterio piedra" drive="https://drive.google.com/file/d/1iXmZybhYMB2av_PmxSC6TXG4v3pClaWY/view?usp=sharing" mega="https://mega.nz/file/pVMCETbK#PclHHGut1y51bVtsKnIamRlgfqps4-wmBWJpzyDtkWU"/>
+		<item title="* Navidad y Reyes 2023/24" drive="https://drive.google.com/file/d/1IWA1-wZWPAwW-SJ2yvSEPNpDtc9geZJk/view?usp=sharing"/>
+    </folder>
+</tree>

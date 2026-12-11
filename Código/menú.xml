@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Menú principal del addon multimedia.
+<!--  Menú principal del addon multimedia.
      <section>  name    = texto que se ve en Kodi
                 icon, thumb, fanart, poster, banner, clearlogo = imágenes opcionales (URL); plot, year, genre... = información
                 catalog = categoría de catalog.json que se abre (por defecto, el mismo nombre)
                 private = true -> pide el PIN de los ajustes (si hay uno)
-     <submenu>  file    = archivo de esta carpeta (Código) que define el submenú -->
+     <submenu>  file    = archivo de esta carpeta (Código) que define el submenú  -->
 <menu>
-    <section id="television" name="Televisión" catalog="Televisión"  banner="https://i.imgur.com/H9T95J5.jpg"   thumb="https://i.imgur.com/B2ob2vq.jpg" fanart="https://i.imgur.com/5r28gnk.jpg" icon="https://i.imgur.com/B2ob2vq.jpg" poster="https://i.imgur.com/B2ob2vq.jpg">
-        <submenu id="tdt" name="TDT" banner="https://i.imgur.com/18ZtB9s.jpg"   thumb="https://i.imgur.com/B2ob2vq.jpg" fanart="https://i.imgur.com/3AEhnPO.jpg" file="TDT.xml" icon="https://i.imgur.com/B2ob2vq.jpg" poster="https://i.imgur.com/B2ob2vq.jpg"/>
-    </section>
-    <section id="peliculas_series" name="Películas y Series" catalog="Películas y Series" thumb="https://i.imgur.com/HxRcdFk.jpg"  banner="https://i.imgur.com/YIZfnoA.jpg" fanart="https://i.imgur.com/yZdqHsk.jpg" icon="https://i.imgur.com/HxRcdFk.jpg" poster="https://i.imgur.com/HxRcdFk.jpg">
-        <submenu id="series" name="Series" file="Series.xml" icon="https://i.imgur.com/gva17lN.jpg"  banner="https://i.imgur.com/cx72Xiz.jpg" fanart="https://i.imgur.com/tCX7R8x.jpg" plot="Series con episodios en Google Drive, Mega, TeraBox, Vidoza, Gamovideo..." thumb="https://i.imgur.com/gva17lN.jpg" poster="https://i.imgur.com/gva17lN.jpg"/>
-        <submenu id="prueba" name="Prueba" file="Prueba.xml" icon="https://i.imgur.com/HxRcdFk.jpg" thumb="https://i.imgur.com/HxRcdFk.jpg" poster="https://i.imgur.com/HxRcdFk.jpg" banner="https://i.imgur.com/YIZfnoA.jpg" fanart="https://i.imgur.com/yZdqHsk.jpg"/>
-        <submenu id="servidores" name="Prueba servidores" file="Prueba servidores.xml" plot="Tres vídeos de ejemplo para probar Drive, Mega, TeraBox, Vidoza y Gamovideo." icon="https://i.imgur.com/HxRcdFk.jpg" thumb="https://i.imgur.com/HxRcdFk.jpg" poster="https://i.imgur.com/HxRcdFk.jpg" banner="https://i.imgur.com/YIZfnoA.jpg" fanart="https://i.imgur.com/yZdqHsk.jpg"/>
-    </section>
-    <section id="entretenimiento" name="Entretenimiento" catalog="Entretenimiento" banner="https://i.imgur.com/VyOC5Pa.jpg" thumb="https://i.imgur.com/T7L0P1E.jpg" fanart="https://i.imgur.com/JfUGruM.jpg" icon="https://i.imgur.com/T7L0P1E.jpg" poster="https://i.imgur.com/T7L0P1E.jpg"/>
-    <section id="privado" name="Privado" catalog="Privado" private="true" thumb="" fanart=""/>
+<section id="television" name="Televisión" catalog="Televisión" thumb="" fanart="">
+<submenu id="tdt" name="TDT" file="TDT.xml"/>
+</section>
+<section id="peliculas_series" name="Películas y Series" catalog="Películas y Series" thumb="" fanart="">
+<submenu id="series" name="Series" file="Series.xml" icon="" fanart="" plot="Series con episodios en Google Drive, Mega, TeraBox, Vidoza, Gamovideo..."/>
+<submenu id="prueba" name="Prueba" file="Prueba.xml"/>
+<submenu id="servidores" name="Prueba servidores" file="Prueba servidores.xml" plot="Tres vídeos de ejemplo para probar Drive, Mega, TeraBox, Vidoza y Gamovideo."/>
+</section>
+<section id="entretenimiento" name="Entretenimiento" catalog="Entretenimiento" thumb="" fanart=""/>
+<section id="privado" name="Privado" catalog="Privado" private="true" thumb="" fanart="">
+<submenu id="videos_familia" name="Videos familia" file="Videos familia.xml" plot="Vídeos de la familia por años, alojados en Google Drive o Mega."/>
+</section>
 </menu>
