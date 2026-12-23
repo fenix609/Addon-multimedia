@@ -14,7 +14,7 @@
        <folder name="Año 2013" mega_folder="https://mega.nz/folder/XXXXXXXX#YYYYYYYYYYYYYYYYYYYYYY"/> -->
 <tree name="Videos familia">
 
-	<folder name="Año 2007" year="2007" plot="Vídeos de la familia del año 2007.">
+	<folder name="Año 2007" year="2007" plot="Vídeos de la familia del año 2007.">	<!--rebisar-->
 		<item title="* 2007 BAUTIZO AINHOA" plot="" year="2007"
               drive="" mega="https://mega.nz/file/bh0hAQjJ#hcKF8S5WuWwBgkzI8gDtpPBOJOKV05b_rjGhyZylXYE" thumb=""/>
 			  			  		
@@ -115,6 +115,7 @@
 		
     </folder>
 	<folder name="Año 2015" year="2015" plot="Vídeos de la familia del año 2015.">
+	
 		<item title="* Festibal-cumpleaños Ainhoa 2015" plot="" year="2015"
               drive="https://drive.google.com/file/d/1QQYD60DT1YlU5CGfsO0MhuBtRlYbrC5Q/view?usp=sharing" mega="https://mega.nz/file/vGpRWCLB#aI1JS2etmJicLenlAc_XvF8TicQ5EnKNdjEQkTtVCuA" thumb=""/>
 		
@@ -131,7 +132,21 @@
               drive="https://drive.google.com/file/d/1ZI7ffLfdv4p16uBNXHZv66is22vJa8kz/view?usp=sharing" mega="https://mega.nz/file/2PwmSLhB#pCWBe32KGG1wL2MzIgzLuyC1LUmvIGjYtwAoaIBmhIY" thumb=""/>
 			  		  		
 	</folder>
-	
+	<folder name="Año 2016" year="2016" plot="Vídeos de la familia del año 2016.">
+		<item title="* Berga nieve 2016" plot="" year="2016"
+              drive="https://drive.google.com/file/d/1uePOmmVlUCgIB_Aw2Xl8ng1neGTOtmNc/view?usp=sharing" mega="https://mega.nz/file/vpVCSQra#T7Iqkro8dMRI9R373VX-m7qNly8Qq15bQOfJlF-hJvM" thumb=""/>
+			  
+		<item title="* " plot="" year="2016"
+              drive="" mega="" thumb=""/>
+			  
+		<item title="* " plot="" year="2016"
+              drive="" mega="" thumb=""/>
+			  
+		<item title="* " plot="" year="2016"
+              drive="" mega="" thumb=""/>
+			  
+			  		
+	</folder>
 	
 	
 	
