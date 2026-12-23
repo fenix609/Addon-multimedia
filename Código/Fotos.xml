@@ -29,7 +29,7 @@
        "Presentación aleatoria (con subcarpetas)" (todas las fotos, también las de las subcarpetas, mezcladas).
      El tiempo entre fotos se cambia en Kodi: Ajustes > Reproductor > Imágenes (o Ajustes > Medios > Imágenes). -->
 <tree name="Fotos">
-    <folder name="Mi primer álbum">
-        <item title="(Añade aquí tus fotos de Drive o Mega - mira los comentarios de Fotos.xml)" type="image" drive=""/>
+    <folder name="Fotos Lisboa 2026">
+        <item title="Fotos Lisboa 2026" type="image" mega="https://mega.nz/folder/T0cWiYZJ#P7pVc1LCu2dlLDwsmC9BCg"/>
     </folder>
 </tree>

@@ -13,7 +13,12 @@
        <folder name="Año 2013" drive_folder="https://drive.google.com/drive/folders/XXXXXXXXXXXXXXXX"/>
        <folder name="Año 2013" mega_folder="https://mega.nz/folder/XXXXXXXX#YYYYYYYYYYYYYYYYYYYYYY"/> -->
 <tree name="Videos familia">
-    
+
+	<folder name="Año 2007" year="2007" plot="Vídeos de la familia del año 2007.">
+		<item title="* 2007 BAUTIZO AINHOA" plot="" year="2007"
+              drive="" mega="https://mega.nz/file/bh0hAQjJ#hcKF8S5WuWwBgkzI8gDtpPBOJOKV05b_rjGhyZylXYE" thumb=""/>
+			  			  		
+	</folder>   
 	<folder name="Año 2010" year="2010" plot="Vídeos de la familia del año 2010.">
 		<item title="* " plot="" year="2010"
               drive="" mega="" thumb=""/>
@@ -58,7 +63,7 @@
 
 		<item title="* Port aventura navidad y reyes 2012-13" drive="https://drive.google.com/file/d/1hXeFG6hGg3SvJh0-rdJfN9YvO5kNWYn7/view?usp=sharing" mega="https://mega.nz/file/3sAwFABQ#IL93mFr8ylB2-k9yGR9-YLiBaQDCR7UY0plBJkGpZ84"/>
 		
-		<item title="* varios móvil-pantano-felicitación Navidad" plot="" year="2012" drive="https://drive.google.com/file/d/1dj1R9ThdkZmnCtrk5tIDtVgwMMpkombQ/view?usp=sharing" mega="https://mega.nz/file/et0SmLSb#V7rpDLE7J1ioTPrZVPWEHyCzxaRrj3UrwB9gCjT4FYA" thumb=""/>		  	  		
+		<item title="* Varios móvil-pantano-felicitación Navidad" plot="" year="2012" drive="https://drive.google.com/file/d/1dj1R9ThdkZmnCtrk5tIDtVgwMMpkombQ/view?usp=sharing" mega="https://mega.nz/file/et0SmLSb#V7rpDLE7J1ioTPrZVPWEHyCzxaRrj3UrwB9gCjT4FYA" thumb=""/>		  	  		
 	
 	</folder>	
 	<folder name="Año 2013" year="2013" plot="Vídeos de la familia del año 2013.">
@@ -104,13 +109,13 @@
 		<item title="* Verano2014-Cunit pesca-camping Creixell-Tarragona-tossa" plot="" year="2014"
               drive="https://drive.google.com/file/d/1fnhE3R--rcjG0coAJKMTO9YbNm54fki4/view?usp=sharing" mega="https://mega.nz/file/u05AAZqL#gJxFBG0lUTAWqiftHfExMoiuk9XixTKvvC854gHztgg" thumb=""/>
 		
-		<item title="* bolets-festival Ainhoa-patinaje Navidad-Reyes 2014-15" plot="" year="2014"
+		<item title="* Bolets-festival Ainhoa-patinaje Navidad-Reyes 2014-15" plot="" year="2014"
               drive="https://drive.google.com/file/d/1Or-soOX-iHJgR2E7nMhKL-Ybn_LzmlXb/view?usp=sharing" mega="https://mega.nz/file/eTYg2CJR#DZzDZEUYoqdDGGGBDOgUtAKpuWexQHbgkyKewggFQxU" thumb=""/>
         
 		
     </folder>
 	<folder name="Año 2015" year="2015" plot="Vídeos de la familia del año 2015.">
-		<item title="* festibal-cumpleaños Ainhoa 2015" plot="" year="2015"
+		<item title="* Festibal-cumpleaños Ainhoa 2015" plot="" year="2015"
               drive="https://drive.google.com/file/d/1QQYD60DT1YlU5CGfsO0MhuBtRlYbrC5Q/view?usp=sharing" mega="https://mega.nz/file/vGpRWCLB#aI1JS2etmJicLenlAc_XvF8TicQ5EnKNdjEQkTtVCuA" thumb=""/>
 		
 		<item title="* Entrenamiento cole Xavi 2015" plot="" year="2015"
@@ -119,7 +124,7 @@
 		<item title="* Olot la Fallera de Jordá 2015" plot="" year="2015"
               drive="https://drive.google.com/file/d/1QA3WVn5rYth9L47A1FtXc9sNztTDu2vQ/view?usp=sharing" mega="https://mega.nz/file/bDIlSJxR#SFHMmd3JdhaN_NXChe-m3srrYhEG-dC3Y5RQWT1PeEU" thumb=""/>
 			  
-		<item title="* verano 2015 Bioparc" plot="" year="2015"
+		<item title="* Verano 2015 Bioparc" plot="" year="2015"
               drive="https://drive.google.com/file/d/1J34-7ZI6dfw0SjnTi6ka7YNJhqLdP2Zj/view?usp=sharing" mega="https://mega.nz/file/bXQzUZwQ#2dWzZOWMZieStn7Z7wt1tttHLiojOVXEpiqeMD_Um8I" thumb=""/>
 			  
 		<item title="* Navidad-Reyes 2015-16" plot="" year="2015"
@@ -130,8 +135,8 @@
 	
 	
 	
-<folder name="Año 2025" year="2015" fanart="https://mega.nz/file/W0UUCDSL#oIO966qWVT4zVSh1GpmSTu8oXh4BHsTC7r_mzyca5rY"_plot="Vídeos de la familia del año 2025.">
-		<item title="* verano 2025-lisboa" plot="" year="2025"	fanart="https://mega.nz/file/WhlkXagb#zkOxoAplFZ-Bq0VnhciIqCTGdbC54cVTt2_qMw07rdQ"
+<folder name="Año 2026" year="2026" fanart="https://mega.nz/file/W0UUCDSL#oIO966qWVT4zVSh1GpmSTu8oXh4BHsTC7r_mzyca5rY"_plot="Vídeos de la familia del año 2026.">
+		<item title="* Verano 2026-lisboa" plot="" year="2026"	fanart="https://mega.nz/file/WhlkXagb#zkOxoAplFZ-Bq0VnhciIqCTGdbC54cVTt2_qMw07rdQ"
               drive="" mega="https://mega.nz/file/uhURgTxT#8WvwJ4nc9Ia-zu9V3xuf1brWXV87c0iZh-h_Phc7cM4" thumb=""/>
 			  
 		<item title="* " plot="" year="2025"
